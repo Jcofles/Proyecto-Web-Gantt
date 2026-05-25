@@ -818,36 +818,36 @@ const DIAGRAMS = [
             name: 'Definición de alcance del proyecto',
             resp: 'Todos', asignado: 'Julian · Wilfer · Carlos', start: 1, dur: 1,
             priority: 'alta', category: 'Objetivo', progress: 1.0,
-            desc: 'Objetivos del proyecto definidos: Sistema GPS para localizar salones en campus UniEspinal. Permitir localización mediante GPS del celular, validar coordenadas, generar rutas entre nodos.'
-          },
-          {
-            name: 'Validación de ubicación (error 500 resuelto)',
-            resp: 'Julian', asignado: 'Julian Cofles', start: 1, dur: 1,
-            priority: 'alta', category: 'Objetivo', progress: 1.0,
-            desc: 'Implementación inicial de validación de ubicación. Primeros errores identificados y resueltos. Commit: validacion de ubicacion y arreglo del error 500 (03-06).'
-          },
-          {
-            name: 'Ubicación en tiempo real (básica)',
-            resp: 'Wilfer', asignado: 'Wilfer Mendoza', start: 1, dur: 1,
-            priority: 'alta', category: 'Objetivo', progress: 1.0,
-            desc: 'Sistema de geolocalización en tiempo real implementado. Captura de coordenadas GPS del dispositivo funcional (03-06).'
+            desc: 'Los tres integrantes definieron conjuntamente los objetivos centrales del sistema: localizar salones y puntos de referencia en el campus UniEspinal mediante GPS, validar coordenadas geográficas en tiempo real y generar rutas entre nodos del campus. Esta definición colectiva garantizó que las decisiones técnicas posteriores estuvieran alineadas con una visión compartida del producto final.'
           },
           {
             name: 'App Flutter: captura de coordenadas de zonas',
             resp: 'Julian', asignado: 'Julian Cofles', start: 1, dur: 1,
             priority: 'alta', category: 'Según lo previsto', progress: 1.0,
-            desc: 'Desarrollo de aplicativo móvil en Flutter para registrar y guardar las coordenadas GPS de las zonas a mapear en el Bloque D. El APK fue exportado al celular Android mediante Android Studio, conectando el dispositivo con cable USB-C desde Visual Studio Code para compilar y desplegar directamente en el dispositivo físico.'
+            desc: 'Julian Esteban Cofles Olivar desarrolló un aplicativo móvil en Flutter para registrar y guardar las coordenadas GPS de las zonas a mapear en el campus. El APK fue compilado y desplegado directamente en su dispositivo Android, conectando el celular mediante cable USB-C desde Visual Studio Code con Android Studio. Esta herramienta fue indispensable para levantar los datos de campo previos al mapeo digital del Bloque D.'
           },
           {
-            name: 'Implementación de túnel (conexión)',
+            name: 'Validación de ubicación (error 500 resuelto)',
+            resp: 'Julian', asignado: 'Julian Cofles', start: 1, dur: 1,
+            priority: 'alta', category: 'Según lo previsto', progress: 1.0,
+            desc: 'Julian Cofles resolvió uno de los primeros obstáculos técnicos: la validación de la ubicación del usuario y el error HTTP 500 en las primeras pruebas de comunicación. Su resolución oportuna evidenció la necesidad de una arquitectura robusta entre el frontend móvil y el backend, permitiendo continuar el desarrollo sin interrupciones significativas. Commit: validacion de ubicacion y arreglo del error 500 (03-06).'
+          },
+          {
+            name: 'Geolocalización en tiempo real (módulo base)',
+            resp: 'Wilfer', asignado: 'Wilfer Mendoza', start: 1, dur: 1,
+            priority: 'alta', category: 'Objetivo', progress: 1.0,
+            desc: 'Wilfer Jhojan Mendoza Sánchez implementó el primer módulo funcional de geolocalización en tiempo real. La captura de coordenadas GPS directamente desde el dispositivo móvil representó el núcleo tecnológico del sistema; su correcto funcionamiento desde esta etapa temprana validó la viabilidad técnica del proyecto completo (03-06).'
+          },
+          {
+            name: 'Implementación de túnel (conexión local)',
             resp: 'Carlos', asignado: 'Carlos Valencia', start: 2, dur: 1,
             priority: 'media', category: 'Según lo previsto', progress: 1.0,
-            desc: 'Configuración de túnel para conectar frontend y backend localmente. Primer sistema de comunicación establecido (03-06).'
+            desc: 'Carlos Valencia Rivera configuró túneles de Cloudflare para el frontend y el backend, lo que permitió exponer ambos servicios mediante URLs públicas mientras el equipo no contaba con hosting. Este mecanismo fue fundamental para instalar y probar la PWA UniMaps en dispositivos Android reales usando el enlace generado por Cloudflare, posibilitando las pruebas de sensores y GPS directamente desde el celular (03-06).'
           }
         ]
       },
       {
-        name: 'Desarrollo Móvil y Sensores',
+        name: 'Desarrollo Web Móvil y Sensores (PWA)',
         short: 'Sensores',
         color: '#0f3460',
         light: '#edf4fb',
@@ -856,25 +856,25 @@ const DIAGRAMS = [
             name: 'Mapeo del Bloque D e integración giroscopio',
             resp: 'Julian', asignado: 'Julian Cofles', start: 2, dur: 1,
             priority: 'alta', category: 'Según lo previsto', progress: 1.0,
-            desc: 'Mapeo digital del Bloque D completado. Primer intento de integración de giroscopio para detectar orientación del usuario (03-08).'
+            desc: 'Julian Cofles realizó el mapeo digital del Bloque D usando las coordenadas recolectadas con el app Flutter, primer esfuerzo concreto por representar digitalmente el espacio físico del campus. Simultáneamente inició la integración del giroscopio a través de la PWA UniMaps, instalada en dispositivos Android mediante el enlace de Cloudflare, lo que permitió probar los sensores en condiciones reales sin necesidad de hosting (03-08).'
           },
           {
-            name: 'Pruebas de localización #1',
+            name: 'Pruebas de localización en campo #1',
             resp: 'Wilfer', asignado: 'Wilfer Mendoza', start: 2, dur: 1,
             priority: 'alta', category: 'Según lo previsto', progress: 1.0,
-            desc: 'Primeras pruebas en el campo del sistema de localización. Validación de precisión GPS en campus (03-12).'
+            desc: 'Wilfer Mendoza ejecutó las primeras pruebas de localización en condiciones reales del campus mediante la PWA UniMaps instalada en dispositivos Android, validando la precisión del sistema GPS. Estas pruebas fueron cruciales para identificar variaciones de señal según la zona e implementar parámetros de tolerancia aceptables en la detección de ubicación (03-12).'
           },
           {
-            name: 'Giroscopio funcional y correcciones',
+            name: 'Giroscopio funcional y notificaciones',
             resp: 'Carlos', asignado: 'Carlos Valencia', start: 3, dur: 1,
             priority: 'media', category: 'Según lo previsto', progress: 1.0,
-            desc: 'Giroscopio completamente funcional. Sistema de notificaciones para instalación agregado. Errores en notificaciones resueltos (03-12).'
+            desc: 'Carlos Valencia completó la integración funcional del giroscopio resolviendo los errores detectados en la etapa anterior, e incorporó un sistema de notificaciones que guiaba al usuario durante el proceso de instalación de la aplicación (03-12).'
           },
           {
-            name: 'Mejora de túnel y brújula',
+            name: 'Mejora de túnel y brújula digital',
             resp: 'Todos', asignado: 'Julian · Wilfer · Carlos', start: 4, dur: 1,
             priority: 'media', category: 'Según lo previsto', progress: 1.0,
-            desc: 'Mejoras en comunicación backend-frontend. Brújula digital integrada para orientación de usuario (03-14).'
+            desc: 'Sesión conjunta donde el equipo mejoró el sistema de túnel backend-frontend e integró una brújula digital al sistema, dotando a la aplicación de una referencia de orientación cardinal que complementa la información GPS. Estas mejoras demostraron la capacidad del equipo para trabajar coordinadamente ante retos técnicos transversales (03-14).'
           }
         ]
       }
