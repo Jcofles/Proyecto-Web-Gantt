@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GPS Bloque D · UniEspinal · Gantt 2026</title>
+<title>Mapeo Digital GPS · 1er Piso Bloque D · UniEspinal · Gantt 2026</title>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500;600;700;800;900&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 :root {
@@ -645,7 +645,7 @@ body {
 <header class="masthead">
   <div class="masthead-left">
     <div class="project-code">GPS·UniEspinal·2026</div>
-    <div class="project-title">Sistema de Localización &nbsp;<em>Bloque D, Cafetería New y Entrada de la Universidad</em></div>
+    <div class="project-title">Mapeo Digital tipo GPS &nbsp;<em>Primer Piso de Bloque D, Cafetería y Entrada de UniEspinal</em></div>
   </div>
   <div class="masthead-stats">
     <div class="stat"><div class="stat-val">10 sem · 4 días</div><div class="stat-lbl">Trabajo real</div></div>
@@ -654,7 +654,7 @@ body {
     <div class="dv"></div>
     <div class="stat"><div class="stat-val">25</div><div class="stat-lbl">Tareas</div></div>
     <div class="dv"></div>
-    <div class="stat"><div class="stat-val">3</div><div class="stat-lbl">Integrantes</div></div>
+    <div class="stat"><div class="stat-val">2</div><div class="stat-lbl">Integrantes</div></div>
   </div>
 </header>
 
@@ -696,10 +696,6 @@ body {
   <div class="team-member">
     <div class="member-avatar" style="background:#0f3460">WM</div>
     <div><div class="member-name">Wilfer Jhojan Mendoza Sánchez</div><div class="member-role">Ing. Sistemas</div></div>
-  </div>
-  <div class="team-member">
-    <div class="member-avatar" style="background:#d4380d">CV</div>
-    <div><div class="member-name">Carlos Valencia Rivera</div><div class="member-role">Ing. Sistemas</div></div>
   </div>
 </div>
 
@@ -816,15 +812,15 @@ const DIAGRAMS = [
         tasks: [
           {
             name: 'Definición de alcance del proyecto',
-            resp: 'Todos', asignado: 'Julian · Wilfer · Carlos', start: 1, dur: 1,
+            resp: 'Todos', asignado: 'Julian · Wilfer', start: 1, dur: 1,
             priority: 'alta', category: 'Objetivo', progress: 1.0,
-            desc: 'Los tres integrantes definieron conjuntamente los objetivos centrales del sistema: localizar salones y puntos de referencia en el campus UniEspinal mediante GPS, validar coordenadas geográficas en tiempo real y generar rutas entre nodos del campus. Esta definición colectiva garantizó que las decisiones técnicas posteriores estuvieran alineadas con una visión compartida del producto final.'
+            desc: 'Los dos integrantes definieron conjuntamente los objetivos centrales del sistema: localizar salones y puntos de referencia en el campus UniEspinal mediante GPS, validar coordenadas geográficas en tiempo real y generar rutas entre nodos del campus. Esta definición colectiva garantizó que las decisiones técnicas posteriores estuvieran alineadas con una visión compartida del producto final.'
           },
           {
             name: 'App Flutter: captura de coordenadas de zonas',
             resp: 'Julian', asignado: 'Julian Cofles', start: 1, dur: 1,
             priority: 'alta', category: 'Según lo previsto', progress: 1.0,
-            desc: 'Julian Esteban Cofles Olivar desarrolló un aplicativo móvil en Flutter para registrar y guardar las coordenadas GPS de las zonas a mapear en el campus. El APK fue compilado y desplegado directamente en su dispositivo Android, conectando el celular mediante cable USB-C desde Visual Studio Code con Android Studio. Esta herramienta fue indispensable para levantar los datos de campo previos al mapeo digital del Bloque D.'
+            desc: 'Julian Esteban Cofles Olivar desarrolló un aplicativo móvil en Flutter para registrar y guardar las coordenadas GPS de las zonas a mapear en el campus. El APK fue compilado y desplegado directamente en su dispositivo Android, conectando el celular mediante cable USB-C desde Visual Studio Code con Android Studio. Esta herramienta fue indispensable para levantar los datos de campo previos al mapeo digital del primer piso del Bloque D.'
           },
           {
             name: 'Validación de ubicación (error 500 resuelto)',
@@ -840,9 +836,9 @@ const DIAGRAMS = [
           },
           {
             name: 'Implementación de túnel (conexión local)',
-            resp: 'Carlos', asignado: 'Carlos Valencia', start: 2, dur: 1,
+            resp: 'Julian', asignado: 'Julian Cofles', start: 2, dur: 1,
             priority: 'media', category: 'Según lo previsto', progress: 1.0,
-            desc: 'Carlos Valencia Rivera configuró túneles de Cloudflare para el frontend y el backend, lo que permitió exponer ambos servicios mediante URLs públicas mientras el equipo no contaba con hosting. Este mecanismo fue fundamental para instalar y probar la PWA UniMaps en dispositivos Android reales usando el enlace generado por Cloudflare, posibilitando las pruebas de sensores y GPS directamente desde el celular (03-06).'
+            desc: 'Julian Esteban Cofles Olivar configuró túneles de Cloudflare para el frontend y el backend, lo que permitió exponer ambos servicios mediante URLs públicas mientras el equipo no contaba con hosting. Este mecanismo fue fundamental para instalar y probar la PWA UniMaps en dispositivos Android reales usando el enlace generado por Cloudflare, posibilitando las pruebas de sensores y GPS directamente desde el celular (03-06).'
           }
         ]
       },
@@ -853,10 +849,10 @@ const DIAGRAMS = [
         light: '#edf4fb',
         tasks: [
           {
-            name: 'Mapeo del Bloque D e integración giroscopio',
+            name: 'Mapeo del 1er piso Bloque D e integración giroscopio',
             resp: 'Julian', asignado: 'Julian Cofles', start: 2, dur: 1,
             priority: 'alta', category: 'Según lo previsto', progress: 1.0,
-            desc: 'Julian Cofles realizó el mapeo digital del Bloque D usando las coordenadas recolectadas con el app Flutter, primer esfuerzo concreto por representar digitalmente el espacio físico del campus. Simultáneamente inició la integración del giroscopio a través de la PWA UniMaps, instalada en dispositivos Android mediante el enlace de Cloudflare, lo que permitió probar los sensores en condiciones reales sin necesidad de hosting (03-08).'
+            desc: 'Julian Cofles realizó el mapeo digital del primer piso del Bloque D usando las coordenadas recolectadas con el app Flutter, primer esfuerzo concreto por representar digitalmente el espacio físico del campus. Simultáneamente inició la integración del giroscopio a través de la PWA UniMaps, instalada en dispositivos Android mediante el enlace de Cloudflare, lo que permitió probar los sensores en condiciones reales sin necesidad de hosting (03-08).'
           },
           {
             name: 'Pruebas de localización en campo #1',
@@ -866,13 +862,13 @@ const DIAGRAMS = [
           },
           {
             name: 'Giroscopio funcional y notificaciones',
-            resp: 'Carlos', asignado: 'Carlos Valencia', start: 3, dur: 1,
+            resp: 'Wilfer', asignado: 'Wilfer Mendoza', start: 3, dur: 1,
             priority: 'media', category: 'Según lo previsto', progress: 1.0,
-            desc: 'Carlos Valencia completó la integración funcional del giroscopio resolviendo los errores detectados en la etapa anterior, e incorporó un sistema de notificaciones que guiaba al usuario durante el proceso de instalación de la aplicación (03-12).'
+            desc: 'Wilfer Jhojan Mendoza Sánchez completó la integración funcional del giroscopio resolviendo los errores detectados en la etapa anterior, e incorporó un sistema de notificaciones que guiaba al usuario durante el proceso de instalación de la aplicación (03-12).'
           },
           {
             name: 'Mejora de túnel y brújula digital',
-            resp: 'Todos', asignado: 'Julian · Wilfer · Carlos', start: 4, dur: 1,
+            resp: 'Todos', asignado: 'Julian · Wilfer', start: 4, dur: 1,
             priority: 'media', category: 'Según lo previsto', progress: 1.0,
             desc: 'Sesión conjunta donde el equipo mejoró el sistema de túnel backend-frontend e integró una brújula digital al sistema, dotando a la aplicación de una referencia de orientación cardinal que complementa la información GPS. Estas mejoras demostraron la capacidad del equipo para trabajar coordinadamente ante retos técnicos transversales (03-14).'
           }
@@ -900,7 +896,7 @@ const DIAGRAMS = [
           },
           {
             name: 'Sistema de migas de pan (breadcrumb)',
-            resp: 'Carlos', asignado: 'Carlos Valencia', start: 1, dur: 1,
+            resp: 'Wilfer', asignado: 'Wilfer Mendoza', start: 1, dur: 1,
             priority: 'media', category: 'Según lo previsto', progress: 1.0,
             desc: 'Navegación con migas de pan implementada. Permite a usuarios saber su ubicación en la estructura de aplicación (04-16).'
           },
@@ -926,7 +922,7 @@ const DIAGRAMS = [
           },
           {
             name: 'Estructura de tablas en BD',
-            resp: 'Carlos', asignado: 'Carlos Valencia', start: 2, dur: 1,
+            resp: 'Julian', asignado: 'Julian Cofles', start: 2, dur: 1,
             priority: 'alta', category: 'Objetivo', progress: 1.0,
             desc: 'Tablas de usuarios y configuraciones iniciales creadas. Índices definidos. Schema optimizado para crecimiento.'
           },
@@ -966,7 +962,7 @@ const DIAGRAMS = [
           },
           {
             name: 'API endpoints para consultas de nodos',
-            resp: 'Carlos', asignado: 'Carlos Valencia', start: 2, dur: 1,
+            resp: 'Julian', asignado: 'Julian Cofles', start: 2, dur: 1,
             priority: 'alta', category: 'Según lo previsto', progress: 1.0,
             desc: 'Endpoints: GET /nodos, POST /nodos/search, GET /nodos/:id. Respuestas en JSON estructuradas. CORS configurado. Endpoints completamente funcionales y validados antes del cierre del proyecto el 30 de mayo.'
           }
@@ -992,7 +988,7 @@ const DIAGRAMS = [
           },
           {
             name: 'Configuración Railway para deploy',
-            resp: 'Carlos', asignado: 'Carlos Valencia', start: 2, dur: 2,
+            resp: 'Wilfer', asignado: 'Wilfer Mendoza', start: 2, dur: 2,
             priority: 'alta', category: 'Riesgo medio', progress: 1.0,
             desc: 'Railway configurado para producción. Variables de entorno definidas. BD en producción parcialmente funcional. 8 ajustes realizados (05-15 a 05-16). Deploy final estable y operativo antes de la entrega del proyecto.'
           }
@@ -1018,7 +1014,7 @@ const DIAGRAMS = [
           },
           {
             name: 'Actualización logo y configuración',
-            resp: 'Carlos', asignado: 'Carlos Valencia', start: 4, dur: 1,
+            resp: 'Julian', asignado: 'Julian Cofles', start: 4, dur: 1,
             priority: 'baja', category: 'Según lo previsto', progress: 1.0,
             desc: 'Logo e identidad visual actualizado. Nombres de proyecto sincronizados. Configuración global revisada (05-19).'
           }
@@ -1032,7 +1028,7 @@ const DIAGRAMS = [
         tasks: [
           {
             name: 'Pruebas de sistema integrado',
-            resp: 'Todos', asignado: 'Julian · Wilfer · Carlos', start: 3, dur: 2,
+            resp: 'Todos', asignado: 'Julian · Wilfer', start: 3, dur: 2,
             priority: 'alta', category: 'Riesgo medio', progress: 1.0,
             desc: 'Pruebas integrales del sistema. Búsqueda + geolocalización + rutas. Identificación de bugs pendientes. QA finalizado. Sistema completamente probado y validado para entrega el 2 de junio.'
           },
